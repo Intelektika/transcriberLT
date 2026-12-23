@@ -58,25 +58,14 @@ By default, the transcript is written beside the audio file with a
 
 ### Configuration
 
-  ------------------------------------------------------------------------
-  Variable                                   Default Description
-  --------------------- ---------------------------- ---------------------
-  `API_KEY`                                 Required Intelektika API key
-
-  `OUTPUT_FILE`           Input filename with `.txt` Transcript output
-                                           extension path
-
-  `SPEAKERS`                                     `0` Auto-detect speaker-count
-                                                     value
-
-  `POLL_INTERVAL`                                `5` Seconds between
-                                                     status checks
-
-  `MAX_WAIT`                                  `1800` Maximum polling time
-                                                     in seconds
-
-  ------------------------------------------------------------------------
-
+  |Variable                                   |Default |Description|
+  |---|---|---|
+  |`API_KEY`                                 |Required |Intelektika ASR API key|
+  |`OUTPUT_FILE`           |Input filename with `.txt` |Transcript output  extension path|
+  |`SPEAKERS`                                     |`0` |Auto-detect speaker-count value|
+  |`POLL_INTERVAL`                                |`5` |Seconds between status checks|
+  |`MAX_WAIT`                                  |`1800` |Maximum polling time in seconds|
+                                                    
 Examples:
 
 ``` bash
