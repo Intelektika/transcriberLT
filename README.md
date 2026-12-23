@@ -69,8 +69,8 @@ By default, the transcript is written beside the audio file with a
   `OUTPUT_FILE`           Input filename with `.txt` Transcript output
                                            extension path
 
-  `SPEAKERS`                                     `1` Speaker-count value
-                                                     sent during upload
+  `SPEAKERS`                                     `0` Auto-detect speaker-count
+                                                     value
 
   `POLL_INTERVAL`                                `5` Seconds between
                                                      status checks
