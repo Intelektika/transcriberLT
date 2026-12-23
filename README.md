@@ -143,26 +143,6 @@ is printed so the job can be investigated or cleaned up separately.
 -   **Server cleanup fails:** keep the transcription ID and retry the
     documented DELETE endpoint after checking the API response.
 
-## Security
-
--   Keep API keys in environment variables or a secret manager.
--   Do not commit API keys, private recordings, transcripts, or other
-    sensitive data unless you have permission to publish them.
--   Consider adding audio, transcript, subtitle, and local secret/config
-    files to `.gitignore` if they should not be tracked.
-
-Example `.gitignore`:
-
-``` gitignore
-.env
-*.wav
-*.mp3
-*.m4a
-```
-
-Add `*.txt` only if you also want Git to ignore all text files; doing so
-can hide other useful project files.
-
 ## Copyright and License
 
 Copyright © 2026 Intelektika.
@@ -175,10 +155,6 @@ You may share and adapt `transcribe.sh`, including for commercial purposes, prov
 - Copyright holder: Intelektika
 - Licensed material: `transcribe.sh` only
 - License: [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)
-
-**Scope exclusions:** This license applies only to the `transcribe.sh` file as published in this repository. It does not apply to any other files in the repository, the Intelektika API or its services, API documentation or specifications, websites, names, logos, trademarks, or other materials. Those remain subject to their respective owners' rights and applicable terms.
-
-This license notice does not imply that this repository, the script, or any related software is an official Intelektika product or is endorsed by Intelektika.
 
 ## Intelektika Lithuanian Speech Recognizer
 
