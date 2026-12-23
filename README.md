@@ -47,9 +47,6 @@ Set your API key:
 export API_KEY="YOUR_INTELEKTIKA_ASR_API_KEY"
 ```
 
-Do not commit API keys to GitHub or put a real key directly in the
-script.
-
 ## Usage
 
 ``` bash
